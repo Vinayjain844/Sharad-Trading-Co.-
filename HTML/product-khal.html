@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>सोयाबीन खल — Sharad Trading Co.</title>
+<meta name="description" content="सोयाबीन से तेल निकालने के बाद बचा प्रोटीन से भरपूर हिस्सा — देवास में सीधे मंडी से ताज़ा मिलता है।">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Mukta:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --soil:#221D16; --soil-soft:#3a3226;
+    --parchment:#EFE6D2; --parchment-deep:#e4d7b8;
+    --soybean:#4f6e45; --soybean-deep:#3a5233;
+    --wheat:#d9a441; --clay:#9c4a22; --clay-deep:#7d3a1a;
+    --husk:#c9bb98; --maxw:900px;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--parchment);color:var(--soil);font-family:'Mukta',sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;}
+  h1,h2,h3{font-family:'Yatra One',cursive;font-weight:400;color:var(--soil);}
+  .eng{font-family:'Mukta',sans-serif;font-weight:600;}
+  .mono{font-family:'JetBrains Mono',monospace;}
+  a{color:inherit;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px;}
+
+  header{position:sticky;top:0;z-index:50;background:rgba(239,230,210,0.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--husk);}
+  .headbar{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;max-width:var(--maxw);margin:0 auto;}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;}
+  .brand .mark{width:38px;height:38px;border-radius:10px;background:var(--soybean);color:var(--parchment);display:flex;align-items:center;justify-content:center;font-family:'Yatra One',cursive;font-size:18px;flex-shrink:0;}
+  .brand .name{font-family:'Yatra One',cursive;font-size:1.1rem;}
+  .brand .name small{display:block;font-family:'Mukta',sans-serif;font-size:0.62rem;font-weight:600;color:var(--soil-soft);letter-spacing:0.08em;}
+  .call-pill{display:flex;align-items:center;gap:8px;background:var(--clay);color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px;font-weight:700;font-size:0.88rem;}
+
+  main{padding:40px 0 60px;}
+  .breadcrumb{font-size:0.82rem;color:var(--soil-soft);margin-bottom:18px;}
+  .breadcrumb a{color:var(--soybean-deep);text-decoration:none;font-weight:700;}
+
+  .prod-hero{display:flex;gap:20px;align-items:flex-start;margin-bottom:8px;}
+  .prod-icon{width:60px;height:60px;border-radius:14px;flex-shrink:0;display:flex;align-items:center;justify-content:center;}
+  .prod-icon.fert{background:var(--soybean);}
+  .prod-icon.feed{background:var(--wheat);}
+  .prod-title{font-size:2rem;margin:0 0 6px;}
+  .prod-tag{display:inline-block;font-size:0.75rem;font-weight:700;color:var(--soybean-deep);background:var(--parchment-deep);padding:4px 12px;border-radius:999px;margin-bottom:8px;}
+  .prod-lede{font-size:1.05rem;color:var(--soil-soft);margin:6px 0 0;max-width:560px;}
+
+  .strata{width:100%;height:28px;display:block;margin:34px 0;}
+
+  .fact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-bottom:8px;}
+  .fact-tile{background:#fff;border:1px solid var(--husk);border-radius:12px;padding:16px 18px;}
+  .fact-tile .k{font-size:0.72rem;font-weight:700;color:var(--soil-soft);text-transform:uppercase;letter-spacing:0.05em;margin-bottom:6px;}
+  .fact-tile .v{font-family:'JetBrains Mono',monospace;font-weight:600;font-size:1.1rem;color:var(--clay);}
+
+  section.block{margin-bottom:8px;}
+  section.block h2{font-size:1.4rem;margin:0 0 14px;}
+  .use-list{margin:0;padding-left:22px;}
+  .use-list li{margin-bottom:10px;}
+
+  .note-box{background:var(--soil);color:var(--parchment);border-radius:16px;padding:22px 24px;margin:20px 0;}
+  .note-box h3{color:var(--wheat);font-family:'Mukta',sans-serif;font-weight:800;font-size:0.85rem;text-transform:uppercase;letter-spacing:0.06em;margin:0 0 12px;}
+  .note-box p{margin:0 0 8px;font-size:0.95rem;color:var(--husk);}
+  .note-box p:last-child{margin-bottom:0;}
+
+  .govt-link{display:flex;align-items:center;gap:14px;background:var(--parchment-deep);border:1px solid var(--husk);border-radius:14px;padding:16px 18px;text-decoration:none;margin-top:6px;}
+  .govt-link .l1{font-size:0.75rem;font-weight:700;color:var(--soybean-deep);text-transform:uppercase;letter-spacing:0.05em;}
+  .govt-link .l2{font-weight:700;}
+  .govt-link svg{margin-left:auto;flex-shrink:0;}
+
+  .cta-row{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap;}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:12px;text-decoration:none;font-weight:700;font-size:0.95rem;}
+  .btn-primary{background:var(--clay);color:#fff;box-shadow:0 4px 0 var(--clay-deep);}
+  .btn-ghost{background:transparent;border:2px solid var(--soybean-deep);color:var(--soybean-deep);}
+
+  @media (max-width:600px){
+    .prod-title{font-size:1.6rem;}
+    .prod-hero{flex-direction:column;}
+    body{padding-bottom:54px;}
+  }
+
+  .mobile-bar{position:fixed;bottom:0;left:0;right:0;z-index:60;display:none;gap:1px;background:var(--husk);}
+  .mobile-bar a{flex:1;text-align:center;padding:14px 0;font-weight:800;text-decoration:none;font-size:0.95rem;}
+  .mobile-bar .call{background:var(--clay);color:#fff;}
+  .mobile-bar .wa{background:var(--soybean);color:#fff;}
+  @media (max-width:600px){.mobile-bar{display:flex;}}
+  :focus-visible{outline:3px solid var(--wheat);outline-offset:2px;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="headbar">
+    <a class="brand" href="index.html">
+      <span class="mark">श</span>
+      <span class="name">शरद ट्रेडिंग कंपनी<small class="eng">SHARAD TRADING CO.</small></span>
+    </a>
+    <a class="call-pill" href="tel:+919993591835">📞 9993591835</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="breadcrumb"><a href="index.html">होम (Home)</a> / <a href="index.html#products">उत्पाद (Products)</a> / सोयाबीन खल</div>
+
+    <div class="prod-hero">
+      <div class="prod-icon feed"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#221D16" stroke-width="2"><path d="M4 9h16l-1.5 11a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2z"/><path d="M4 9l2-5h12l2 5"/></svg></div>
+      <div>
+        <span class="prod-tag eng">पशु आहार (Cattle Feed) · प्रोटीन स्रोत (Protein Source)</span>
+        <h1 class="prod-title">सोयाबीन खल <span class="eng" style="font-size:1rem;color:var(--soil-soft);font-weight:600;">(Soybean Oil Cake (De-oiled Meal))</span></h1>
+        <p class="prod-lede">सोयाबीन से तेल निकालने के बाद बचा प्रोटीन से भरपूर हिस्सा — देवास में सीधे मंडी से ताज़ा मिलता है।</p>
+      </div>
+    </div>
+
+    <svg class="strata" viewBox="0 0 900 28" preserveAspectRatio="none"><rect width="900" height="8" fill="#3a3226"/><rect y="8" width="900" height="13" fill="#221D16"/><rect y="21" width="900" height="7" fill="#d9a441" opacity="0.5"/></svg>
+
+    <div class="fact-grid">
+      <div class="fact-tile"><div class="k eng">प्रोटीन (Protein)</div><div class="v">उच्च स्रोत</div></div>
+      <div class="fact-tile"><div class="k eng">बनता है (Made From)</div><div class="v">तेल निकालने के बाद</div></div>
+      <div class="fact-tile"><div class="k eng">उपयुक्त (Suitable For)</div><div class="v">हर उम्र का पशु</div></div>
+      <div class="fact-tile"><div class="k eng">ख़ासियत (Specialty)</div><div class="v">देवास में स्थानीय व ताज़ा</div></div>
+    </div>
+
+    <section class="block" style="margin-top:32px;">
+      <h2>फ़ायदे व उपयोग (Benefits &amp; Uses)</h2>
+      <ul class="use-list"><li>सोयाबीन तेल निकालने के बाद बचा हिस्सा होने के कारण यह प्रोटीन (Protein) का एक भरोसेमंद व किफ़ायती स्रोत है।</li><li>दूध उत्पादन बढ़ाने के साथ-साथ बछड़ों की बढ़वार और गर्भवती पशुओं की ज़रूरत पूरी करने में मदद करता है।</li><li>देवास "सोया कैपिटल" होने के कारण यहां की खल ताज़ी और स्थानीय स्तर पर आसानी से उपलब्ध रहती है — ढुलाई की लागत भी कम रहती है।</li></ul>
+    </section>
+
+    <div class="note-box">
+      <h3 class="eng">ध्यान रखें (Keep in Mind)</h3>
+      <p>ताज़ी खल की पहचान — हल्की सोंधी खुशबू और सूखापन; बासी या सीली खल से बचें, यह पशु के स्वास्थ्य पर असर डाल सकती है।</p>
+    </div>
+
+    <a class="govt-link" href="https://agmarknet.gov.in/" target="_blank" rel="noopener">
+      <div>
+        <div class="l1 eng">सरकारी सुविधा (Govt. Resource)</div>
+        <div class="l2">सोयाबीन मंडी भाव (Soybean Market Price) — एग्रीमार्कनेट</div>
+      </div>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9c4a22" stroke-width="2"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+    </a>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="tel:+919993591835">9993591835 पर कॉल करें (Call Now)</a>
+      <a class="btn btn-ghost" href="index.html#products">← और उत्पाद देखें (More Products)</a>
+    </div>
+  </div>
+</main>
+
+<div class="mobile-bar">
+  <a class="call" href="tel:+919993591835">📞 कॉल करें</a>
+  <a class="wa" href="https://wa.me/919993591835" target="_blank" rel="noopener">💬 व्हाट्सएप</a>
+</div>
+
+</body>
+</html>

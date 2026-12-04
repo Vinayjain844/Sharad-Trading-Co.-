@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>शरद ट्रेडिंग कंपनी | Sharad Trading Co. — देवास</title>
+<meta name="description" content="शरद ट्रेडिंग कंपनी — देवास में उर्वरक और पशु आहार की भरोसेमंद दुकान, कृषि उपज मंडी के पास।">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="pre  connect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Mukta:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../CSS/style-1.css">
+
+<!-- <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest"> -->
+
+</head>
+<body>
+  
+
+<header>
+  <div class="headbar">
+    <a class="brand" href="#top">
+      <span class="mark">श</span>
+      <span class="name">शरद ट्रेडिंग कंपनी<small class="eng">SHARAD TRADING CO. · DEWAS</small></span>
+    </a>
+    <a class="call-pill" href="tel:+919993591835">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>कॉल करें (Call)</span>
+    </a>
+  </div>
+  <div class="header-2">
+  <nav class="subnav">
+    <div class="wrap">
+      <a href="#products">उत्पाद (Products)</a>
+      <a href="#govt">सरकारी सुविधाएं (Govt. Services)</a>
+      <a href="#updates">बाज़ार अपडेट (Market Updates)</a>
+      <a href="#about" id="align-right">हमारे बारे में (About Us)</a>
+    </div>
+  </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow eng">देवास ज़िला · सोया कैपिटल ऑफ़ इंडिया</div>
+        <h1 class="hero-title">देवास की काली मिट्टी जितना <span class="accent">गहरा भरोसा</span> <span class="eng" style="font-size:1.1rem; color:var(--soil-soft); display:block; margin-top:6px;">(Trust as deep as Dewas's black soil)</span></h1>
+        <p class="lede">शरद ट्रेडिंग कंपनी में उर्वरक और पशु आहार — मंडी के भाव पर, सही जानकारी के साथ। हम जानते हैं आपकी फ़सल कब क्या मांगती है।</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="tel:+919993591835">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            9993591835 पर कॉल करें
+          </a>
+          <a class="btn btn-ghost" href="#products">उत्पाद देखें</a>
+        </div>
+      </div>
+
+      <!-- FASAL CHAKRA — signature interactive element -->
+      <div class="chakra-card">
+        <h3>फ़सल चक्र (Crop Cycle)</h3>
+        <p class="chakra-sub eng">आपकी फ़सल के हिसाब से, कब क्या ज़रूरी है</p>
+        <div class="wheel-wrap">
+          <svg id="wheelSvg" width="260" height="260" viewBox="0 0 260 260">
+            <circle cx="130" cy="130" r="105" fill="none" stroke="#e4d7b8" stroke-width="26"/>
+            <!-- kharif arc: roughly June to Oct -->
+            <path id="arcKharif" d="M 130 25 A 105 105 0 0 1 218.5 178" fill="none" stroke="#4f6e45" stroke-width="26" stroke-linecap="round"/>
+            <!-- rabi arc: roughly Oct to March -->
+            <path id="arcRabi" d="M 218.5 178 A 105 105 0 0 1 65 219" fill="none" stroke="#d9a441" stroke-width="26" stroke-linecap="round"/>
+            <!-- zaid arc: short summer gap, March to June -->
+            <path id="arcZaid" d="M 65 219 A 105 105 0 0 1 130 25" fill="none" stroke="#c9bb98" stroke-width="26" stroke-linecap="round"/>
+            <circle cx="130" cy="130" r="72" fill="#fff"/>
+            <text x="130" y="124" text-anchor="middle" font-family="Yatra One" font-size="18" fill="#221D16">फ़सल</text>
+            <text x="130" y="146" text-anchor="middle" font-family="Yatra One" font-size="18" fill="#221D16">चक्र</text>
+          </svg>
+        </div>
+        <div class="tabs">
+          <button class="tab kharif" data-stage="kharif" data-active="true">खरीफ़ (Kharif) · जून–अक्टू</button>
+          <button class="tab rabi" data-stage="rabi">रबी (Rabi) · अक्टू–मार्च</button>
+          <button class="tab zaid" data-stage="zaid">ज़ायद (Zaid) · मार्च–जून</button>
+        </div>
+        <div class="stage-panel" id="stagePanel"></div>
+      </div>
+    </div>
+  </section>
+
+  <svg class="strata" viewBox="0 0 1200 34" preserveAspectRatio="none"><rect width="1200" height="10" fill="#3a3226"/><rect y="10" width="1200" height="16" fill="#221D16"/><rect y="26" width="1200" height="8" fill="#4f6e45" opacity="0.5"/></svg>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about">
+    <div class="wrap about-grid">
+      <div>
+        <div class="section-head">
+          <h2>शरद जी की दुकान, देवास की मिट्टी से जुड़ी (Sharad ji's Shop, Rooted in Dewas Soil)</h2>
+        </div>
+        <p class="lede">देवास मालवा के पठार में बसा है — यहाँ की काली कपासी मिट्टी सोयाबीन, गेहूं और चने के लिए जानी जाती है। इसी वजह से देवास को देश की "सोया कैपिटल" भी कहा जाता है। हमारी दुकान इसी मिट्टी और इसी मंडी के भरोसे पर टिकी है।</p>
+        <p class="lede">शरद जी खुद हर ग्राहक से मिलकर उसकी ज़मीन, फ़सल और ज़रूरत को समझते हैं — फिर सही उर्वरक और पशु आहार का सुझाव देते हैं। कोई जल्दबाज़ी नहीं, कोई थोपी हुई सलाह नहीं।</p>
+      </div>
+      <div class="fact-box">
+        <h4 class="eng">देवास ज़िला — एक नज़र (Dewas District — At a Glance)</h4>
+        <div class="fact-row"><span>मुख्य फ़सलें (Main Crops)</span><span>सोयाबीन, गेहूं, चना, कपास</span></div>
+        <div class="fact-row"><span>मिट्टी (Soil)</span><span>काली कपासी मिट्टी</span></div>
+        <div class="fact-row"><span>क्षेत्र (Region)</span><span>मालवा पठार</span></div>
+        <div class="fact-row"><span>औसत वर्षा (Avg. Rainfall)</span><span class="mono">~1000 मिमी/वर्ष</span></div>
+        <div class="fact-row"><span>पहचान (Identity)</span><span>सोया कैपिटल ऑफ़ इंडिया</span></div>
+      </div>
+    </div>
+  </section>
+
+  <svg class="strata" viewBox="0 0 1200 34" preserveAspectRatio="none"><rect width="1200" height="10" fill="#3a3226"/><rect y="10" width="1200" height="16" fill="#221D16"/><rect y="26" width="1200" height="8" fill="#d9a441" opacity="0.5"/></svg>
+
+  <!-- ================= PRODUCTS ================= -->
+  <section id="products">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>हमारे उत्पाद (Our Products)</h2>
+        <p class="lede">फ़सल हो या पशु — दोनों के लिए भरोसेमंद सामान, एक ही छत के नीचे।</p>
+      </div>
+      <div class="product-cols">
+        <div>
+          <div class="col-title fert">
+            <span class="icon-badge fert">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 22c-5-2-8-6-8-11a8 8 0 0 1 16 0c0 5-3 9-8 11z"/><path d="M12 22V10"/></svg>
+            </span>
+            <h3 class="eng">उर्वरक (Fertilizers)</h3>
+          </div>
+
+          <a class="card" href="product-urea.html">
+            <svg class="ci" viewBox="0 0 24 24" fill="none" stroke="#4f6e45" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M10 4v16"/></svg>
+            <div><h4>यूरिया (Urea)</h4><p>बढ़वार की अवस्था में नाइट्रोजन के लिए — खरीफ़ और रबी, दोनों में इस्तेमाल होता है।</p></div>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="#c9bb98" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+          </a>
+          <a class="card" href="product-dap.html">
+            <svg class="ci" viewBox="0 0 24 24" fill="none" stroke="#4f6e45" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M10 4v16"/></svg>
+            <div><h4>डीएपी (DAP)</h4><p>बुवाई के समय जड़ों की मज़बूत शुरुआत के लिए — फ़ॉस्फ़ोरस और नाइट्रोजन का मेल।</p></div>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="#c9bb98" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+          </a>
+          <a class="card" href="product-npk.html">
+            <svg class="ci" viewBox="0 0 24 24" fill="none" stroke="#4f6e45" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M10 4v16"/></svg>
+            <div><h4>एनपीके कॉम्प्लेक्स (NPK Complex)</h4><p>संतुलित पोषण — जब मिट्टी को तीनों मुख्य तत्व एक साथ चाहिए।</p></div>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="#c9bb98" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+          </a>
+          <a class="card" href="product-mop.html">
+            <svg class="ci" viewBox="0 0 24 24" fill="none" stroke="#4f6e45" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M10 4v16"/></svg>
+            <div><h4>पोटाश (MOP)</h4><p>फल-दाना भरने और फ़सल को मज़बूती देने के लिए।</p></div>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="#c9bb98" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+          </a>
+          <a class="card" href="product-zinc.html">
+            <svg class="ci" viewBox="0 0 24 24" fill="none" stroke="#4f6e45" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M10 4v16"/></svg>
+            <div><h4>जिंक व सूक्ष्म पोषक तत्व (Zinc & Micronutrients)</h4><p>काली मिट्टी में अक्सर कमी पाई जाने वाली चीज़ें — उपज बढ़ाने में मदद करती हैं।</p></div>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="#c9bb98" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+          </a>
+        </div>
+
+        <div>
+          <div class="col-title feed">
+            <span class="icon-badge feed">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#221D16" stroke-width="2"><path d="M4 9h16l-1.5 11a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2z"/><path d="M4 9l2-5h12l2 5"/></svg>
+            </span>
+            <h3 class="eng">पशु आहार (Cattle Feed)</h3>
+          </div>
+
+          <a class="card" href="product-concentrate.html">
+            <svg class="ci" viewBox="0 0 24 24" fill="none" stroke="#d9a441" stroke-width="2"><path d="M4 9h16l-1.5 11a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2z"/><path d="M4 9l2-5h12l2 5"/></svg>
+            <div><h4>पशु आहार कॉन्संट्रेट (Cattle Feed Concentrate)</h4><p>दुधारू पशुओं के लिए संतुलित आहार — पूरे साल उपलब्ध।</p></div>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="#c9bb98" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+          </a>
+          <a class="card" href="product-khal.html">
+            <svg class="ci" viewBox="0 0 24 24" fill="none" stroke="#d9a441" stroke-width="2"><path d="M4 9h16l-1.5 11a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2z"/><path d="M4 9l2-5h12l2 5"/></svg>
+            <div><h4>सोयाबीन खल (Soybean Oil Cake)</h4><p>प्रोटीन से भरपूर — देवास की सोयाबीन मंडी से सीधा जुड़ाव, ताज़ी खल।</p></div>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="#c9bb98" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+          </a>
+          <a class="card" href="product-chuni.html">
+            <svg class="ci" viewBox="0 0 24 24" fill="none" stroke="#d9a441" stroke-width="2"><path d="M4 9h16l-1.5 11a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2z"/><path d="M4 9l2-5h12l2 5"/></svg>
+            <div><h4>चूनी व भूसा (Wheat Bran & Fodder)</h4><p>रबी की कटाई के बाद — रोज़ के चारे में मिलाने के लिए बढ़िया मात्रा में।</p></div>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="#c9bb98" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+          </a>
+          <a class="card" href="product-mineral.html">
+            <svg class="ci" viewBox="0 0 24 24" fill="none" stroke="#d9a441" stroke-width="2"><path d="M4 9h16l-1.5 11a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2z"/><path d="M4 9l2-5h12l2 5"/></svg>
+            <div><h4>मिनरल मिश्रण (Mineral Mixture)</h4><p>पशुओं की सेहत और दूध उत्पादन बनाए रखने के लिए ज़रूरी मिनरल्स।</p></div>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="#c9bb98" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <svg class="strata" viewBox="0 0 1200 34" preserveAspectRatio="none"><rect width="1200" height="10" fill="#3a3226"/><rect y="10" width="1200" height="16" fill="#221D16"/><rect y="26" width="1200" height="8" fill="#9c4a22" opacity="0.5"/></svg>
+
+  <!-- ================= TRUST ================= -->
+  <section id="trust">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>हमारी सलाह, आपके भले के लिए (Our Advice, For Your Own Good)</h2>
+      </div>
+      <div class="trust-grid">
+        <div class="trust-card">
+          <div class="num eng">मिट्टी की जांच (Soil Testing)</div>
+          <h4>पहले परीक्षण, फिर उर्वरक (Test First, Fertilize Later)</h4>
+          <p>हर खेत की मिट्टी अलग होती है, बिल्कुल वैसे ही जैसे हर घर की दाल का स्वाद अलग होता है — बिना चखे नमक का अंदाज़ा लगाना मुश्किल है। बिना जांचे उर्वरक डालना भी वैसा ही जुआ है: कभी ज़्यादा पड़ जाए तो फ़सल पर बोझ, कभी कम पड़ जाए तो मेहनत अधूरी। इसलिए सही मात्रा तय करने के लिए, देवास के कृषि विज्ञान केंद्र से मिट्टी की मुफ़्त जांच ज़रूर करवाएं। हम उस रिपोर्ट को ध्यान से पढ़कर, अंदाज़े से नहीं बल्कि आंकड़ों के आधार पर, आपकी ज़मीन के लिए सही उत्पाद और सही मात्रा दोनों सुझाएंगे — न ज़्यादा, न कम, ठीक उतना जितना आपकी मिट्टी असल में मांगती है।</p>
+        </div>
+        <div class="trust-card">
+          <div class="num eng">ताज़ा माल (Fresh Stock)</div>
+          <h4>मंडी जैसा भाव, दुकान जैसा भरोसा (Mandi Rates, Shop-Level Trust)</h4>
+          <p>बड़े शहर की चमचमाती दुकान का भाव ज़्यादा और देहात की दुकान का माल पुराना — यह सोच हमने बदलने की ठानी है। हम सीधे मंडी और भरोसेमंद कंपनियों से माल मंगाते हैं, बीच के कई हाथों को छोड़कर, ताकि न तो आपकी जेब पर ज़्यादा बोझ पड़े और न ही सामान की गुणवत्ता से कोई समझौता हो। बोरी पुरानी सीलन वाली नहीं, ताज़ी और सही तारीख़ की मिलेगी — क्योंकि आपकी फ़सल का भविष्य किसी पुराने स्टॉक पर दांव पर नहीं लगाया जा सकता।</p>
+        </div>
+        <div class="trust-card">
+          <div class="num eng">आमने-सामने सलाह (Face-to-Face Advice)</div>
+          <h4>बिना जल्दबाज़ी की बातचीत (Conversations Without Any Hurry)</h4>
+          <p>यहाँ कोई कंप्यूटर स्क्रीन आपकी फ़सल का फ़ैसला नहीं करती, न ही कोई सेल्समैन टारगेट पूरा करने के चक्कर में आपको ज़्यादा सामान थमा देता है। शरद जी खुद हर ग्राहक के पास बैठते हैं, चाय की चुस्की के बीच आपकी ज़मीन, आपकी फ़सल और आपके पशुओं का हाल-चाल पूछते हैं, और तभी कोई सुझाव देते हैं जब पूरी बात समझ आ जाए। न कोई जल्दबाज़ी, न कोई थोपी हुई सलाह — बस उतनी ही बात, जितनी एक भरोसेमंद पड़ोसी अपने किसान भाई से करता है।</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <svg class="strata" viewBox="0 0 1200 34" preserveAspectRatio="none"><rect width="1200" height="10" fill="#3a3226"/><rect y="10" width="1200" height="16" fill="#221D16"/><rect y="26" width="1200" height="8" fill="#4f6e45" opacity="0.5"/></svg>
+
+  <!-- ================= GOVT / FIELD KNOWLEDGE ================= -->
+  <section id="govt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>सरकारी सुविधाएं — अपने खेत के बारे में जानें (Govt. Services — Know About Your Field)</h2>
+        <p class="lede">भारत सरकार के ये पोर्टल हर किसान के लिए मुफ़्त हैं — मिट्टी की जांच से लेकर मंडी भाव तक, अपने खेत की पूरी जानकारी यहां पाएं।</p>
+      </div>
+      <div class="govt-grid">
+        <div class="govt-card">
+          <span class="tag eng">मिट्टी (Soil)</span>
+          <h4>मृदा स्वास्थ्य कार्ड (Soil Health Card)</h4>
+          <p>अपने खेत की मिट्टी की मुफ़्त जांच करवाएं और तत्वों की कमी के हिसाब से सही उर्वरक की सलाह पाएं।</p>
+          <a class="go" href="https://soilhealth.dac.gov.in/" target="_blank" rel="noopener">soilhealth.dac.gov.in ↗</a>
+        </div>
+        <div class="govt-card">
+          <span class="tag eng">मंडी भाव (Market Price)</span>
+          <h4>एग्रीमार्कनेट (Agmarknet)</h4>
+          <p>देश भर की मंडियों के रोज़ के भाव और आवक — फ़सल बेचने से पहले सही दाम जानें।</p>
+          <a class="go" href="https://agmarknet.gov.in/" target="_blank" rel="noopener">agmarknet.gov.in ↗</a>
+        </div>
+        <div class="govt-card">
+          <span class="tag eng">बिक्री (Selling)</span>
+          <h4>ई-नाम (e-NAM)</h4>
+          <p>राष्ट्रीय इलेक्ट्रॉनिक बाज़ार से जुड़ें और स्थानीय मंडी के बाहर भी अपनी फ़सल का दाम पाएं।</p>
+          <a class="go" href="https://www.enam.gov.in/" target="_blank" rel="noopener">enam.gov.in ↗</a>
+        </div>
+        <div class="govt-card">
+          <span class="tag eng">मौसम व सलाह (Weather & Advisory)</span>
+          <h4>किसान सुविधा / एम-किसान (mKisan)</h4>
+          <p>मौसम की चेतावनी, कीट-रोग की सलाह, बीज-खाद डीलर सूची — एक ही जगह पर।</p>
+          <a class="go" href="https://mkisan.gov.in/" target="_blank" rel="noopener">mkisan.gov.in ↗</a>
+        </div>
+        <div class="govt-card">
+          <span class="tag eng">आर्थिक सहायता (Financial Aid)</span>
+          <h4>पीएम-किसान (PM-KISAN)</h4>
+          <p>पात्र छोटे व सीमांत किसानों को हर साल ₹6,000 की सीधी बैंक सहायता।</p>
+          <a class="go" href="https://pmkisan.gov.in/" target="_blank" rel="noopener">pmkisan.gov.in ↗</a>
+        </div>
+        <div class="govt-card">
+          <span class="tag eng">बीमा (Insurance)</span>
+          <h4>प्रधानमंत्री फ़सल बीमा योजना (PMFBY)</h4>
+          <p>सूखा, बाढ़ या अन्य प्राकृतिक आपदा से फ़सल के नुकसान पर बीमा सुरक्षा।</p>
+          <a class="go" href="https://pmfby.gov.in/" target="_blank" rel="noopener">pmfby.gov.in ↗</a>
+        </div>
+        <div class="govt-card">
+          <span class="tag eng">पशुपालन (Animal Husbandry)</span>
+          <h4>ई-पशुहाट (e-Pashuhaat)</h4>
+          <p>पशु खरीद-बिक्री, नस्ल और स्वास्थ्य से जुड़ी जानकारी के लिए सरकारी मंच।</p>
+          <a class="go" href="https://www.epashuhaat.gov.in/" target="_blank" rel="noopener">epashuhaat.gov.in ↗</a>
+        </div>
+        <div class="govt-card">
+          <span class="tag eng">सभी योजनाएं (All Schemes)</span>
+          <h4>किसान पोर्टल (Farmer Portal)</h4>
+          <p>केंद्र सरकार की सभी कृषि योजनाओं, सब्सिडी और सेवाओं की एक जगह जानकारी।</p>
+          <a class="go" href="https://farmer.gov.in/" target="_blank" rel="noopener">farmer.gov.in ↗</a>
+        </div>
+      </div>
+      <p class="govt-disclaimer">ये सभी भारत सरकार के आधिकारिक पोर्टल हैं। शरद ट्रेडिंग कंपनी का इनसे कोई सीधा संबंध नहीं है — किसान भाइयों की सुविधा के लिए यहां जोड़ा गया है।</p>
+    </div>
+  </section>
+
+  <svg class="strata" viewBox="0 0 1200 34" preserveAspectRatio="none"><rect width="1200" height="10" fill="#3a3226"/><rect y="10" width="1200" height="16" fill="#221D16"/><rect y="26" width="1200" height="8" fill="#d9a441" opacity="0.5"/></svg>
+
+  <!-- ================= MARKET UPDATES / BLOG ================= -->
+  <section id="updates">
+    <div class="wrap">
+      <div class="blog-head-row">
+        <div>
+          <h2>बाज़ार अपडेट व ताज़ा भाव (Market Updates & Latest Rates)</h2>
+          <p class="lede" style="margin-top:6px;">शरद ट्रेडिंग कंपनी की तरफ़ से — स्टॉक, भाव और मौसम के हिसाब से सीधी जानकारी</p>
+        </div>
+        <button class="owner-toggle eng" id="ownerToggle">🔓 दुकान मालिक पैनल (Owner Panel)</button>
+      </div>
+
+      <!-- Owner-only posting panel: no password, meant for family use. See note to user. -->
+      <div class="owner-panel" id="ownerPanel">
+        <strong class="eng" style="font-size:0.8rem; color:var(--soil-soft); text-transform:uppercase; letter-spacing:0.05em;">नई पोस्ट जोड़ें — यह सभी विज़िटर को दिखेगी (Add New Post — Visible to All)</strong>
+        <form id="postForm">
+          <label for="postTitle">शीर्षक (Title)</label>
+          <input type="text" id="postTitle" placeholder="जैसे: जुलाई अपडेट — डीएपी व यूरिया स्टॉक उपलब्ध" required>
+          <label for="postBody">जानकारी (Details)</label>
+          <textarea id="postBody" placeholder="ग्राहकों के लिए संदेश लिखें..." required></textarea>
+          <label>भाव जोड़ें (Add Price) (वैकल्पिक)</label>
+          <div class="price-rows" id="priceRows"></div>
+          <div class="actions">
+            <button type="button" class="small-btn ghost" id="addPriceRow">+ भाव की पंक्ति जोड़ें (Add Price Row)</button>
+            <button type="submit" class="small-btn save">पोस्ट करें (Post)</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="post-grid" id="postGrid"></div>
+      <p class="govt-disclaimer">भाव समय-समय पर बदलते रहते हैं और यहां दुकान द्वारा खुद अपडेट किए जाते हैं। पक्की व ताज़ा जानकारी के लिए कॉल करें: <a href="tel:+919993591835" style="color:var(--clay); font-weight:700;">9993591835</a></p>
+    </div>
+  </section>
+
+  <svg class="strata" viewBox="0 0 1200 34" preserveAspectRatio="none"><rect width="1200" height="10" fill="#3a3226"/><rect y="10" width="1200" height="16" fill="#221D16"/><rect y="26" width="1200" height="8" fill="#9c4a22" opacity="0.5"/></svg>
+
+  <!-- ================= LOCATION / CONTACT ================= -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-wrap">
+        <div>
+          <h2>दुकान तक कैसे पहुंचे (How to Reach the Shop)</h2>
+          <div class="addr-line">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#d9a441" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div>
+              <strong>शरद ट्रेडिंग कंपनी</strong>
+              <span>मुख्य सड़क, कृषि उपज मंडी के पास, पशु आहार दुकानों के बीच, देवास (म.प्र.)</span>
+            </div>
+          </div>
+          <div class="addr-line">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#d9a441" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <div>
+              <strong>समय (Time)</strong>
+              <span>हर दिन, सुबह से शाम तक खुला</span>
+            </div>
+          </div>
+          <div class="addr-line">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#d9a441" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>
+            <div>
+              <strong>मालिक (Owner)</strong>
+              <span>शरद कुमार जी जैन</span>
+            </div>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Krishi+Upaj+Mandi+Dewas" target="_blank" rel="noopener" class="btn btn-ghost" style="border-color:var(--husk); color:var(--parchment); margin-top:16px;">नक्शे पर देखें (View on Map) →</a>
+        </div>
+        <div class="contact-actions">
+          <a class="contact-btn" href="tel:+919993591835">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#d9a441" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <div><div class="label">कॉल करें (Call)</div><div class="value">9993591835</div></div>
+          </a>
+          <a class="contact-btn" href="https://wa.me/919993591835" target="_blank" rel="noopener">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4f6e45" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            <div><div class="label">व्हाट्सएप (WhatsApp)</div><div class="value">9993591835</div></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <svg class="strata" viewBox="0 0 1200 34" preserveAspectRatio="none"><rect width="1200" height="10" fill="#3a3226"/><rect y="10" width="1200" height="16" fill="#221D16"/><rect y="26" width="1200" height="8" fill="#9c4a22" opacity="0.5"/></svg>
+
+  <section id="contact">
+    <div class="wrap2">
+      <div class="about-us">
+        <div>
+          <h2 style="text-align: center; font-family: 'Yatra One', cursive; font-size:50px">ABout Us</h2>
+          <div class="image-own" >
+              <img src="dsv.png" alt="This is the Image of owner" style="display: block; height: 200px; width: 200px;">
+          </div>
+        </div>
+      </div>
+    </div>
+    </section>
+
+  <footer>
+    <div class="wrap">
+      शरद ट्रेडिंग कंपनी · देवास (म.प्र.) — © <span id="yr"></span>
+    </div>
+  </footer>
+</main>
+
+<div class="mobile-bar">
+  <a class="call" href="tel:+919993591835">📞 कॉल करें</a>
+  <a class="wa" href="https://wa.me/919993591835" target="_blank" rel="noopener">💬 व्हाट्सएप</a>
+</div>
+
+<script src="../Javascript/script-newProject.js"> </script>
+
+</body>
+</html>
