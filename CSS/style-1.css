@@ -318,3 +318,16 @@
   }
 
   :focus-visible{outline:3px solid var(--wheat); outline-offset:2px;}
+
+.img-own{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.img-own img{
+  display: block;
+  height: 200px; 
+  width: 200px;
+  border-radius: 50%;
+  border: 3px solid darkgrey;
+}
